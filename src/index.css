@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* The Masterpiece Texture */
+body {
+  background-color: #DED9D1; /* Your Paper Color */
+  background-image: url("https://www.transparenttextures.com/patterns/noise-lines.png");
+  background-blend-mode: multiply;
+}
+html {
+  font-size: 14px; /* Slightly smaller base for mobile */
+  scroll-behavior: smooth;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px; /* Restore desktop size */
+  }
+}
