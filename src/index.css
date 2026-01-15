@@ -1,20 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Orbitron:wght@400;500;600;700&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-/* The Masterpiece Texture */
-body {
-  background-color: #DED9D1; /* Your Paper Color */
-  background-image: url("https://www.transparenttextures.com/patterns/noise-lines.png");
-  background-blend-mode: multiply;
-}
-html {
-  font-size: 14px; /* Slightly smaller base for mobile */
-  scroll-behavior: smooth;
+:root {
+  background-color: #1a1a1a;
+  color: #e5e5e5;
+  font-family: 'Inter', sans-serif;
 }
 
-@media (min-width: 768px) {
-  html {
-    font-size: 16px; /* Restore desktop size */
-  }
+body {
+  margin: 0;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
